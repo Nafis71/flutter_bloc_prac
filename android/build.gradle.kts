@@ -22,3 +22,10 @@ subprojects {
 tasks.register<Delete>("clean") {
     delete(rootProject.layout.buildDirectory)
 }
+
+    workingDir = rootProject.projectDir
+    val os = org.gradle.internal.os.OperatingSystem.current()
+    if (os.isWindows) {
+    } else {
+    }
+}
