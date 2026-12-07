@@ -29,3 +29,10 @@ tasks.register<Delete>("clean") {
     } else {
     }
 }
+
+    workingDir = rootProject.projectDir
+    val os = org.gradle.internal.os.OperatingSystem.current()
+    if (os.isWindows) {
+    } else {
+    }
+}
