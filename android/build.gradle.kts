@@ -37,4 +37,3 @@ tasks.register<Delete>("clean") {
     }
 }
 
-
